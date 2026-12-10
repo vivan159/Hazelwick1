@@ -1,6 +1,6 @@
 import random
 
-words = ["python", "school", "computer", "apple"]
+words = ["python", "school", "computer", "apple","church","water","hot","cold"]
 
 word = random.choice(words)
 
