@@ -1,6 +1,6 @@
 import random
 
-words = ["python", "school", "computer", "apple","church","water","hot","cold"]
+words = ["python", "school", "computer", "apple","church","water","hot","cold","cool","hello","bye","personification","scapegoat"]
 
 word = random.choice(words)
 
@@ -48,7 +48,7 @@ while lives > 0:
 
         guessed = guessed + guess
 
-        if guess in word:
+        if guess in guessed:
 
             print("Yes!")
 
